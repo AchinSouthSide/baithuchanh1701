@@ -1,0 +1,89 @@
+{
+  "info": {
+    "name": "Baithuchanh4 API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "CRUD for Classes and Students"
+  },
+  "item": [
+    {
+      "name": "Classes - Get All",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/classes"
+      }
+    },
+    {
+      "name": "Classes - Create",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"CNTT3\",\n  \"description\": \"Lớp Công nghệ thông tin 3\"\n}"
+        },
+        "url": "{{baseUrl}}/api/classes"
+      }
+    },
+    {
+      "name": "Classes - Get By Id",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/classes/1"
+      }
+    },
+    {
+      "name": "Students - Get All",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/students"
+      }
+    },
+    {
+      "name": "Students - Create",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"fullName\": \"Nguyen Van A\",\n  \"email\": \"a@example.com\",\n  \"dateOfBirth\": \"2003-01-01\",\n  \"classId\": 1\n}"
+        },
+        "url": "{{baseUrl}}/api/students"
+      }
+    },
+    {
+      "name": "Students - Get By Id",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/students/1"
+      }
+    },
+    {
+      "name": "Students - Update",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"fullName\": \"Nguyen Van A (Updated)\",\n  \"email\": \"a_updated@example.com\",\n  \"dateOfBirth\": \"2003-01-01\",\n  \"classId\": 2\n}"
+        },
+        "url": "{{baseUrl}}/api/students/1"
+      }
+    },
+    {
+      "name": "Students - Delete",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/students/1"
+      }
+    }
+  ],
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:5292" }
+  ]
+}

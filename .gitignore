@@ -1,0 +1,15 @@
+# NodeJS
+node_modules/
+
+# Visual Studio / C#
+.vs/
+bin/
+obj/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
